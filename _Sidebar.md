@@ -7,7 +7,7 @@
         데일리 스크럼
         <ul>
           <li>
-            <a href="#">hihi</a>
+            <a href="https://github.com/42Heroes/42WLE/wiki/2022-04-14-daily-scrum">2022/04/14</a>
           </li>
         </ul>
       </li>
