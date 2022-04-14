@@ -17,5 +17,5 @@
   - 코딩컨벤션
 - 기술스택 정하기
 
-**참고**
-[개발 프로젝트 진행 순서](https://okdevtv.com/mib/devprocess)
+> **참고**  
+> [개발 프로젝트 진행 순서](https://okdevtv.com/mib/devprocess)
