@@ -15,7 +15,7 @@
         회고
         <ul>
           <li>
-            <a href="#">회고</a>
+            <a href="https://github.com/42Heroes/42WLE/wiki/day1-2022-04-14-daily-review">2022/04/14 회고</a>
           </li>
         </ul>
       </li>
