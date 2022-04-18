@@ -1,9 +1,9 @@
 ### 팀원
 
-|                  Junseo                  |                  Sjo                  | temp  | temp  |
+|                  Junseo                  |                  Sjo                  | Jojoo  | temp  |
 | :--------------------------------------: | :-----------------------------------: | :---: | :---: |
 |                  image                   |                 image                 | image | image |
-| [Junhwan](https://github.com/Seojunhwan) | [Sara-Jo](https://github.com/Sara-Jo) | link  | link  |
+| [Junhwan](https://github.com/Seojunhwan) | [Sara-Jo](https://github.com/Sara-Jo) | [Jojoo](https://github.com/jooocy)  | link  |
 
 
 ### 기술스택
