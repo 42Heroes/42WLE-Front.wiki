@@ -51,6 +51,9 @@
           <li>
             <a href="https://github.com/42Heroes/42WLE/wiki/day2-2022-04-18-daily-review">2022/04/18 회고</a>
           </li>
+          <li>
+            <a href="https://github.com/42Heroes/42WLE/wiki/day3-2022-04-19-daily-review">2022/04/19 회고</a>
+          </li>
         </ul>
       </li>
     </ul>
