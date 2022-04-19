@@ -41,7 +41,7 @@
             <a href="https://github.com/42Heroes/42WLE/wiki/day2-2022-04-18-daily-scrum">2022/04/18</a>
           </li>
           <li>
-            <a href="https://github.com/42Heroes/42WLE/wiki/day3-2022-04-19-daily-scrum">2022/04/18</a>
+            <a href="https://github.com/42Heroes/42WLE/wiki/day3-2022-04-19-daily-scrum">2022/04/19</a>
           </li>
         </ul>
       </li>
