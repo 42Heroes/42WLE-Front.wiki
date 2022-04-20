@@ -40,6 +40,8 @@
   - 채팅 DB 저장 방식 질문
     > WebRTC 연결이 된 후부터는 peer to peer 로 데이터 전송이 가능하지만 데이터 동기화를 위해 DB 에 저장이 필요하다고 생각
     - webRTC(유저간) 와 함께 API(DB 저장을 위해) 찌르기 or socket.io 서버에 저장 후 유저에게 전달
+  - 하나의 EC2 에 DB, socket adapter DB, Server 모두 해놓아도 괜찮을까요 or mongoDB atlas 나 dynamoDB 같은 클라우드DB 를 사용하는게 나을까요?
+  - 대화 방 한 명 나갔을 때 해당 채팅룸 데이터는 어떻게 해야 할지
 
 - 페이지 디자인 완료하기 (색상, 폰트크기, 아이콘)
 - 개발 환경 구축
