@@ -1,6 +1,7 @@
 ### 🙆🏻‍♂️ 오늘 한 일
 
 - 멘토님과 기획 내용에 대해 멘토링 진행
+- [화면 개발 시나리오](https://github.com/42Heroes/42WLE/wiki/%ED%99%94%EB%A9%B4-%EA%B0%9C%EB%B0%9C-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4) 작성
 - figma로 메인페이지 디자인
 
 ### 🙅🏻‍♂️ 오늘 못 한 일
