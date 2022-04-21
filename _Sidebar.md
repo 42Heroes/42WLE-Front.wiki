@@ -46,6 +46,9 @@
           <li>
             <a href="https://github.com/42Heroes/42WLE/wiki/day4-2022-04-20-daily-scrum">2022/04/20</a>
           </li>
+          <li>
+            <a href="https://github.com/42Heroes/42WLE/wiki/day5-2022-04-21-daily-scrum">2022/04/21</a>
+          </li>
         </ul>
       </li>
       <li>
@@ -59,6 +62,9 @@
           </li>
           <li>
             <a href="https://github.com/42Heroes/42WLE/wiki/day4-2022-04-20-daily-review">2022/04/20 회고</a>
+          </li>
+          <li>
+            <a href="https://github.com/42Heroes/42WLE/wiki/day5-2022-04-21-daily-review">2022/04/21 회고</a>
           </li>
         </ul>
       </li>
