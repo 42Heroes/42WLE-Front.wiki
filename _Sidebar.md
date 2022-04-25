@@ -70,5 +70,26 @@
       </li>
     </ul>
   </div>
+<summary>3주차</summary>
+  <div>
+    <ul>
+      <li>
+        데일리 스크럼
+        <ul>
+          <li>
+            <a href="https://github.com/42Heroes/42WLE/wiki/day6-2022-04-25-daily-scrum">2022/04/25</a>
+          </li>
+        </ul>
+      </li>
+      <li>
+        회고
+        <ul>
+          <li>
+            <a href="https://github.com/42Heroes/42WLE/wiki/day6-2022-04-25-daily-review">2022/04/25 회고</a>
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </div>
 </details>
 
