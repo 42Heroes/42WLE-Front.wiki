@@ -5,7 +5,7 @@
 - 페이지 디자인 테마색상, 포인트색상 결정
 - 페이지 상세디자인 완료
 - [페이지별 기능 명세](https://github.com/42Heroes/42WLE/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80%EB%B3%84-%EA%B5%AC%ED%98%84-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8) 확립
-- 기능 버킷리스트 작성
+- [기능 버킷리스트](https://github.com/42Heroes/42WLE/wiki/%EA%B5%AC%ED%98%84%ED%95%A0-%EA%B8%B0%EB%8A%A5-%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8) 작성
 
 ### 🙅🏻‍♂️ 오늘 못 한 일
 
