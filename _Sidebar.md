@@ -70,6 +70,8 @@
       </li>
     </ul>
   </div>
+</details>
+<details>
 <summary>3주차</summary>
   <div>
     <ul>
